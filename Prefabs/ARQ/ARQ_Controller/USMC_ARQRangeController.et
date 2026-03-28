@@ -1,0 +1,27 @@
+USMC_ARQRangeStartConsole : "{98079765627F6EA3}Prefabs/Props/Civilian/Computer_E_01/Computer_E_01_case.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  ActionsManagerComponent "{68AF1B3254618316}" {
+   ActionContexts {
+    UserActionContext "{68AF1B33C729D6AD}" {
+     ContextName "default"
+     Position PointInfo "{68AF1B334FAA62FE}" {
+     }
+     Radius 0.2
+    }
+   }
+   additionalActions {
+    USMC_ARQStartAction "{68AF1B327909670E}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{68AF1B327D3D7C65}" {
+      Name "Start Range"
+      m_sIconName "pick-up"
+     }
+    }
+   }
+  }
+ }
+ coords 0 0 0
+}

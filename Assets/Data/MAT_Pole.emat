@@ -1,0 +1,5 @@
+MatPBRBasic "{C8DA8E52B53802D5}Assets/Data/MAT_Pole.emat" {
+ Emissive 0 0 0 1
+ GlobalLayerBCRMap "{5A510F568950549E}Assets/_SharedData/Wood/ST_WoodPlain_Mid_02_BCR.edds"
+ GlobalLayerNMOMap "{227995E1E63B8447}Assets/_SharedData/Wood/ST_WoodPlain_Mid_01_NMO.edds"
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{CF3D21BB07303548}Assets/Structures/Signs/Warnings/Data/red.edds"
+ NMOMap "{CF104385F0A60EA3}Assets/Structures/Signs/Warnings/Data/Sign_Warnigs_MLOD_NMO.edds"
+}

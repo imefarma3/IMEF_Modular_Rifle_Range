@@ -1,0 +1,608 @@
+USMC_ARQRange ARQ_Range : "{91095E96CA222C78}Prefabs/ARQ/ARQ_Range.et" {
+ coords 100 0 10
+ m_LaneEntityNames +{
+  "ARQ_Lane_12"
+  "ARQ_Lane_19"
+  "ARQ_Lane_28"
+  "ARQ_Lane_35"
+ }
+ m_CommandSpeakerEntityNames +{
+  "RangeSpeaker_3"
+  "RangeSpeaker_4"
+  "RangeSpeaker_5"
+  "RangeSpeaker_6"
+  "RangeSpeaker_7"
+  "RangeSpeaker_8"
+  "RangeSpeaker_9"
+  "RangeSpeaker_10"
+  "RangeSpeaker_11"
+  "RangeSpeaker_12"
+ }
+ {
+  GenericEntity {
+   ID "68F15A10D00685B7"
+   {
+    SCR_DestructibleBuildingEntity {
+     ID "68F15A10D006CC49"
+     {
+      GenericEntity RangeSpeaker_11 {
+       ID "68F76CB0A7F41322"
+      }
+      GenericEntity RangeSpeaker_12 {
+       ID "68F76CB0A7F41323"
+      }
+     }
+    }
+   }
+  }
+  $grp SCR_PowerPole : "{1C07DA757D4C9A15}Prefabs/ARQ/ARQ_Speakers.et" {
+   {
+    coords 10 0 35
+    angles 0 -90 0
+    {
+     GenericEntity RangeSpeaker_1 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords -10 0 35
+    angles 0 90 0
+    {
+     GenericEntity RangeSpeaker_2 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords -10 0 215.88
+    angles 0 90 0
+    {
+     GenericEntity RangeSpeaker_3 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords 10 0 215.88
+    angles 0 -90 0
+    {
+     GenericEntity RangeSpeaker_4 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords -10 0 309.32
+    angles 0 90 0
+    {
+     GenericEntity RangeSpeaker_5 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords 10 0 309.32
+    angles 0 -90 0
+    {
+     GenericEntity RangeSpeaker_6 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords -10 0 400.76
+    angles 0 90 0
+    {
+     GenericEntity RangeSpeaker_7 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords 10 0 400.76
+    angles 0 -90 0
+    {
+     GenericEntity RangeSpeaker_8 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords -10 0 469.34
+    angles 0 90 0
+    {
+     GenericEntity RangeSpeaker_9 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+   {
+    coords 10 0 469.34
+    angles 0 -90 0
+    {
+     GenericEntity RangeSpeaker_10 {
+      ID "68F76CB05F45301B"
+     }
+    }
+   }
+  }
+  $grp USMC_ARQLaneController : "{699DC1E7F84E29E6}Prefabs/ARQ/ARQ_Lane.et" {
+   ARQ_Lane_1 {
+    coords -6.8 0 35
+   }
+   ARQ_Lane_12 {
+    coords -3.4 0 35
+    m_LaneNumber 12
+    {
+     GenericEntity {
+      ID "68F15A10B3214D22"
+      {
+       GenericEntity {
+        ID "68F15A10B321BDD5"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{9E920F4A25E953CE}Assets/AmmoCanMarkers/Data/laneCan_12.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32EC821"
+      {
+       GenericEntity {
+        ID "68F15A10B32EC827"
+        components {
+         MeshObject "{54969A6AAAADA251}" {
+          Materials {
+           MaterialAssignClass "{68F00460379023AF}" {
+            SourceMaterial "SignLarge_01"
+            AssignedMaterial "{D008B5CC185F959B}Assets/LaneMarkers/Data/Lane_12.emat"
+           }
+           MaterialAssignClass "{68F00460379023DE}" {
+            SourceMaterial "SignLarge_01_MLOD"
+            AssignedMaterial "{4BBEAE34DBF47A5C}Assets/LaneMarkers/Data/Lane_12_MLOD.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32016F2"
+      {
+       GenericEntity {
+        ID "68F15A10B3205114"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{9E920F4A25E953CE}Assets/AmmoCanMarkers/Data/laneCan_12.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B3208B13"
+      {
+       GenericEntity {
+        ID "68F15A10B3236C74"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{9E920F4A25E953CE}Assets/AmmoCanMarkers/Data/laneCan_12.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B323CFAD"
+      {
+       GenericEntity {
+        ID "68F15A10B322B2DD"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{9E920F4A25E953CE}Assets/AmmoCanMarkers/Data/laneCan_12.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B322C870"
+      {
+       GenericEntity {
+        ID "68F15A10B32579C9"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{9E920F4A25E953CE}Assets/AmmoCanMarkers/Data/laneCan_12.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+   ARQ_Lane_19 {
+    coords 0 0 35
+    m_LaneNumber 19
+    {
+     GenericEntity {
+      ID "68F15A10B3214D22"
+      {
+       GenericEntity {
+        ID "68F15A10B321BDD5"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{20078A374EB28DBC}Assets/AmmoCanMarkers/Data/laneCan_19.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32EC821"
+      {
+       GenericEntity {
+        ID "68F15A10B32EC827"
+        components {
+         MeshObject "{54969A6AAAADA251}" {
+          Materials {
+           MaterialAssignClass "{68F00460379023AF}" {
+            SourceMaterial "SignLarge_01"
+            AssignedMaterial "{6DD8E74B67448985}Assets/LaneMarkers/Data/Lane_19.emat"
+           }
+           MaterialAssignClass "{68F00460379023DE}" {
+            SourceMaterial "SignLarge_01_MLOD"
+            AssignedMaterial "{1BDE69F3D1B2092A}Assets/LaneMarkers/Data/Lane_19_MLOD.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32016F2"
+      {
+       GenericEntity {
+        ID "68F15A10B3205114"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{20078A374EB28DBC}Assets/AmmoCanMarkers/Data/laneCan_19.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B3208B13"
+      {
+       GenericEntity {
+        ID "68F15A10B3236C74"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{20078A374EB28DBC}Assets/AmmoCanMarkers/Data/laneCan_19.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B323CFAD"
+      {
+       GenericEntity {
+        ID "68F15A10B322B2DD"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{20078A374EB28DBC}Assets/AmmoCanMarkers/Data/laneCan_19.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B322C870"
+      {
+       GenericEntity {
+        ID "68F15A10B32579C9"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{20078A374EB28DBC}Assets/AmmoCanMarkers/Data/laneCan_19.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+   ARQ_Lane_28 {
+    coords 3.4 0 35
+    m_LaneNumber 28
+    {
+     GenericEntity {
+      ID "68F15A10B3214D22"
+      {
+       GenericEntity {
+        ID "68F15A10B321BDD5"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{5C8A9FEA4506489C}Assets/AmmoCanMarkers/Data/laneCan_28.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32EC821"
+      {
+       GenericEntity {
+        ID "68F15A10B32EC827"
+        components {
+         MeshObject "{54969A6AAAADA251}" {
+          Materials {
+           MaterialAssignClass "{68F00460379023AF}" {
+            SourceMaterial "SignLarge_01"
+            AssignedMaterial "{A73367D3E1384E58}Assets/LaneMarkers/Data/Lane_28.emat"
+           }
+           MaterialAssignClass "{68F00460379023DE}" {
+            SourceMaterial "SignLarge_01_MLOD"
+            AssignedMaterial "{0631F7D45BC217F7}Assets/LaneMarkers/Data/Lane_28_MLOD.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32016F2"
+      {
+       GenericEntity {
+        ID "68F15A10B3205114"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{5C8A9FEA4506489C}Assets/AmmoCanMarkers/Data/laneCan_28.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B3208B13"
+      {
+       GenericEntity {
+        ID "68F15A10B3236C74"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{5C8A9FEA4506489C}Assets/AmmoCanMarkers/Data/laneCan_28.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B323CFAD"
+      {
+       GenericEntity {
+        ID "68F15A10B322B2DD"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{5C8A9FEA4506489C}Assets/AmmoCanMarkers/Data/laneCan_28.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B322C870"
+      {
+       GenericEntity {
+        ID "68F15A10B32579C9"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{5C8A9FEA4506489C}Assets/AmmoCanMarkers/Data/laneCan_28.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+   ARQ_Lane_35 {
+    coords 6.8 0 35
+    m_LaneNumber 35
+    {
+     GenericEntity {
+      ID "68F15A10B3214D22"
+      {
+       GenericEntity {
+        ID "68F15A10B321BDD5"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{A1AAEC488C01D6C5}Assets/AmmoCanMarkers/Data/laneCan_35.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32EC821"
+      {
+       GenericEntity {
+        ID "68F15A10B32EC827"
+        components {
+         MeshObject "{54969A6AAAADA251}" {
+          Materials {
+           MaterialAssignClass "{68F00460379023AF}" {
+            SourceMaterial "SignLarge_01"
+            AssignedMaterial "{16C974F739BE9082}Assets/LaneMarkers/Data/Lane_35.emat"
+           }
+           MaterialAssignClass "{68F00460379023DE}" {
+            SourceMaterial "SignLarge_01_MLOD"
+            AssignedMaterial "{3F1BF5B61B179773}Assets/LaneMarkers/Data/Lane_35_MLOD.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B32016F2"
+      {
+       GenericEntity {
+        ID "68F15A10B3205114"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{A1AAEC488C01D6C5}Assets/AmmoCanMarkers/Data/laneCan_35.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B3208B13"
+      {
+       GenericEntity {
+        ID "68F15A10B3236C74"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{A1AAEC488C01D6C5}Assets/AmmoCanMarkers/Data/laneCan_35.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B323CFAD"
+      {
+       GenericEntity {
+        ID "68F15A10B322B2DD"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{A1AAEC488C01D6C5}Assets/AmmoCanMarkers/Data/laneCan_35.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "68F15A10B322C870"
+      {
+       GenericEntity {
+        ID "68F15A10B32579C9"
+        components {
+         MeshObject "{5872F0EB7FA40561}" {
+          Materials {
+           MaterialAssignClass "{68F00462C664B9B8}" {
+            SourceMaterial "M2_AmmoBox"
+            AssignedMaterial "{A1AAEC488C01D6C5}Assets/AmmoCanMarkers/Data/laneCan_35.emat"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

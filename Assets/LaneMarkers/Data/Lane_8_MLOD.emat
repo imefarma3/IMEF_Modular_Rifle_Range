@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 0.745 0.745 0.745 1
+ BCRMap "{1206E54E3F7212EA}Assets/Structures/Signs/Large/Data/8.edds"
+ NMOMap "{1305B8BB10D15538}Assets/Structures/Signs/Large/Data/SignLarge_01_MLOD_NMO.edds"
+}

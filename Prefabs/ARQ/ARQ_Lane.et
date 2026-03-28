@@ -1,0 +1,253 @@
+USMC_ARQLaneController {
+ ID "68F15A10B32EC82D"
+ components {
+  RplComponent "{C4E2A11000000001}" {
+  }
+ }
+ coords 97.75 0 -375
+ m_LaneNumber 1
+ m_ExpertMin 43
+ m_SharpMin 31
+ m_MarksmanMin 15
+ m_ResetBetweenIterations 20
+ m_ResetBetweenPhases 100
+ {
+  $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   Layer4 {
+    ID "68F15A10B32016F2"
+    coords 0 0 274.32
+    {
+     $grp StaticModelEntity : "{39F7EE885940DC8F}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v1.et" {
+      {
+       ID "68F15A10B3205DB7"
+       coords 0 -0.294 -0.177
+       angles 36.487 -180 0
+      }
+      {
+       ID "68F15A10B3205DB8"
+       coords 0 -0.339 -2.721
+       angles 36.949 0 0
+      }
+     }
+     GenericEntity : "{7007B975BEC018D9}Prefabs/Props/Military/AmmoBoxes/AmmoBox_50cal_100rnd.et" {
+      ID "68F15A10B3205114"
+      components {
+       MeshObject "{5872F0EB7FA40561}" {
+        Materials {
+         MaterialAssignClass "{68F00462C664B9B8}" {
+          SourceMaterial "M2_AmmoBox"
+          AssignedMaterial "{7AB16EDCB7EB5D36}Assets/AmmoCanMarkers/Data/laneCan_1.emat"
+         }
+        }
+       }
+       SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+        Enabled 0
+       }
+      }
+      coords -1.152 0.167 -0.196
+      angles 0.593 -41.856 -3.994
+     }
+    }
+   }
+   Layer5 {
+    ID "68F15A10B3208B13"
+    coords 0 0 434.34
+    {
+     $grp StaticModelEntity : "{39F7EE885940DC8F}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v1.et" {
+      {
+       ID "68F15A10B320C527"
+       coords 0 -0.339 -2.721
+       angles 36.949 0 0
+      }
+      {
+       ID "68F15A10B32306EE"
+       coords 0 -0.294 -0.177
+       angles 36.487 -180 0
+      }
+     }
+     GenericEntity : "{7007B975BEC018D9}Prefabs/Props/Military/AmmoBoxes/AmmoBox_50cal_100rnd.et" {
+      ID "68F15A10B3236C74"
+      components {
+       MeshObject "{5872F0EB7FA40561}" {
+        Materials {
+         MaterialAssignClass "{68F00462C664B9B8}" {
+          SourceMaterial "M2_AmmoBox"
+          AssignedMaterial "{7AB16EDCB7EB5D36}Assets/AmmoCanMarkers/Data/laneCan_1.emat"
+         }
+        }
+       }
+       SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+        Enabled 0
+       }
+      }
+      coords -1.152 0.167 -0.196
+      angles 0.593 -41.856 -3.994
+     }
+    }
+   }
+   Layer1 {
+    ID "68F15A10B3214D22"
+    coords 0 0 365.76
+    {
+     $grp StaticModelEntity : "{39F7EE885940DC8F}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v1.et" {
+      {
+       ID "68F15A10B3214D27"
+       coords 0 -0.294 -0.177
+       angles 36.487 -180 0
+      }
+      {
+       ID "68F15A10B321BDD6"
+       coords 0 -0.339 -2.721
+       angles 36.949 0 0
+      }
+     }
+     GenericEntity : "{7007B975BEC018D9}Prefabs/Props/Military/AmmoBoxes/AmmoBox_50cal_100rnd.et" {
+      ID "68F15A10B321BDD5"
+      components {
+       MeshObject "{5872F0EB7FA40561}" {
+        Materials {
+         MaterialAssignClass "{68F00462C664B9B8}" {
+          SourceMaterial "M2_AmmoBox"
+          AssignedMaterial "{7AB16EDCB7EB5D36}Assets/AmmoCanMarkers/Data/laneCan_1.emat"
+         }
+        }
+       }
+       SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+        Enabled 0
+       }
+      }
+      coords -1.152 0.167 -0.196
+      angles 0.593 -41.856 -3.994
+     }
+    }
+   }
+   Layer7 {
+    ID "68F15A10B322C870"
+    {
+     $grp StaticModelEntity : "{39F7EE885940DC8F}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v1.et" {
+      {
+       ID "68F15A10B32518E1"
+       coords 0 -0.339 -2.721
+       angles 36.949 0 0
+      }
+      {
+       ID "68F15A10B32579C8"
+       coords 0 -0.294 -0.177
+       angles 36.487 -180 0
+      }
+     }
+     GenericEntity : "{7007B975BEC018D9}Prefabs/Props/Military/AmmoBoxes/AmmoBox_50cal_100rnd.et" {
+      ID "68F15A10B32579C9"
+      components {
+       MeshObject "{5872F0EB7FA40561}" {
+        Materials {
+         MaterialAssignClass "{68F00462C664B9B8}" {
+          SourceMaterial "M2_AmmoBox"
+          AssignedMaterial "{7AB16EDCB7EB5D36}Assets/AmmoCanMarkers/Data/laneCan_1.emat"
+         }
+        }
+       }
+       SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+        Enabled 0
+       }
+      }
+      coords -1.152 0.167 -0.196
+      angles 0.593 -41.856 -3.994
+     }
+    }
+   }
+   Layer6 {
+    ID "68F15A10B323CFAD"
+    coords 0 0 180.88
+    {
+     $grp StaticModelEntity : "{39F7EE885940DC8F}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v1.et" {
+      {
+       ID "68F15A10B3223685"
+       coords 0 -0.339 -2.721
+       angles 36.949 0 0
+      }
+      {
+       ID "68F15A10B3223686"
+       coords 0 -0.294 -0.177
+       angles 36.487 -180 0
+      }
+     }
+     GenericEntity : "{7007B975BEC018D9}Prefabs/Props/Military/AmmoBoxes/AmmoBox_50cal_100rnd.et" {
+      ID "68F15A10B322B2DD"
+      components {
+       MeshObject "{5872F0EB7FA40561}" {
+        Materials {
+         MaterialAssignClass "{68F00462C664B9B8}" {
+          SourceMaterial "M2_AmmoBox"
+          AssignedMaterial "{7AB16EDCB7EB5D36}Assets/AmmoCanMarkers/Data/laneCan_1.emat"
+         }
+        }
+       }
+       SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+        Enabled 0
+       }
+      }
+      coords -1.152 0.167 -0.196
+      angles 0.593 -41.856 -3.994
+     }
+    }
+   }
+   Layer2 {
+    ID "68F15A10B32EC821"
+    coords 0 0 457.2
+    {
+     $grp SCR_DestructibleEntity : "{3848EA33A0EAB8F6}Prefabs/Structures/BuildingParts/Industrial/ConcretePlant_E_01_Wall.et" {
+      {
+       ID "68F15A10B32EC824"
+       coords -2.116 -4.862 -0.473
+       angles 0 0 0
+      }
+      {
+       ID "68F15A10B32EC825"
+       coords 2.116 -4.862 -0.473
+       angles 0 -180 0
+      }
+     }
+     GenericEntity : "{48C842DD171DE304}Prefabs/Structures/Signs/Large/SignLarge_01_base.et" {
+      ID "68F15A10B32EC827"
+      components {
+       MeshObject "{54969A6AAAADA251}" {
+        Materials {
+         MaterialAssignClass "{68F00460379023AF}" {
+          SourceMaterial "SignLarge_01"
+          AssignedMaterial "{7C631ECB60A59530}Assets/LaneMarkers/Data/Lane_1.emat"
+         }
+         MaterialAssignClass "{68F00460379023DE}" {
+          SourceMaterial "SignLarge_01_MLOD"
+          AssignedMaterial "{375E10B762CEE4EE}Assets/LaneMarkers/Data/Lane_1_MLOD.emat"
+         }
+        }
+       }
+      }
+      coords 0 1.704 3.906
+      angles 0 -180 0
+     }
+     $grp USMC_ARQTarget : "{D788CF791BDBF7E4}Prefabs/Props/Military/Training/USMC_ARQ_TargetInfantry_01.et" {
+      {
+       ID "68F15A10B3210580"
+       coords 0.64 0 0
+       angles 0 -180 0
+       m_TargetId BOX_RIGHT
+      }
+      {
+       ID "68F15A10B3210581"
+       coords -0.64 0 0
+       angles 0 -180 0
+       m_TargetId BOX_LEFT
+      }
+      {
+       ID "68F15A10B32EC838"
+       coords 0 0 0
+       angles 0 -180 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

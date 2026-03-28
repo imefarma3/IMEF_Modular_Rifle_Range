@@ -1,0 +1,24 @@
+GameProject {
+ ID "IMEFModularRifleRange"
+ GUID "68F00478CBA45D5F"
+ TITLE "IMEF_Modular_Rifle_Range"
+ Dependencies {
+  "689049F8E3217F67" "58D0FB3206B6F859" "60B524F7A5AE96A8" ""
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig Xbox {
+  }
+ }
+}

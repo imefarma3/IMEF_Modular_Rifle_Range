@@ -1,0 +1,20 @@
+SCR_PowerPole : "{BA7C46B956A247A1}Prefabs/Structures/Infrastructure/Power/Powerlines/PowerLine_01/PowerLine_01_pole_small_hook_end.et" {
+ ID "51BC7A420489467A"
+ coords 104.34 0 45.55
+ {
+  GenericEntity RangeSpeaker : "{962A737E048E4B9E}Prefabs/Props/Civilian/Loudspeaker_01/Loudspeaker.et" {
+   ID "68F76CB05F45301B"
+   components {
+    SignalsManagerComponent "{68F6FBCC034735E4}" {
+    }
+    SoundComponent "{68F6FBCC0E0B3198}" {
+     Filenames {
+      "{3CA7DF3D2EC2033C}Sounds/ARQ_Sounds.acp"
+     }
+    }
+   }
+   coords 0 7.874 0.225
+   angles -45 0 0
+  }
+ }
+}

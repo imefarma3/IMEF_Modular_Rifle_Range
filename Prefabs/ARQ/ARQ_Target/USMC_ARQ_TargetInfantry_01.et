@@ -1,0 +1,67 @@
+USMC_ARQTarget {
+ ID "689E064A0EE1B8AC"
+ components {
+  SignalsManagerComponent "{689E064A0EE1B8BB}" {
+  }
+  MeshObject "{689E064A0EE1B8B0}" {
+   Object "{74A9218974C65D05}Assets/Props/Military/Training/TargetInfantry_01/TargetInfantry_01.xob"
+   Materials {
+    MaterialAssignClass "{689E064CF8C3DC0F}" {
+     SourceMaterial "Color_palette"
+     AssignedMaterial "{9EAE03E263020569}Assets/Props/Military/Training/TargetInfantry_01/data/USMC_ARQ_TargetInfantry_01_Details_BCR.emat"
+    }
+    MaterialAssignClass "{689E064CF8C3DC1F}" {
+     SourceMaterial "TargetInfantry_01"
+     AssignedMaterial "{0C12389AC74AE934}Assets/Props/Military/Training/TargetInfantry_01/data/USMC_ARQ_TargetInfantry_01.emat"
+    }
+    MaterialAssignClass "{689E064CF8C3DC11}" {
+     SourceMaterial "TargetInfantry_01_Bolts"
+     AssignedMaterial "{A4AFE7F407B567D9}Assets/Props/Military/Training/TargetInfantry_01/data/USMC_ARQ_TargetInfantry_01_Bolts.emat"
+    }
+   }
+  }
+  RigidBody "{689E064A0EE1B8B7}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  ProcAnimComponent "{689E064A0EE1B88A}" {
+   Parameters {
+    ProcAnimParams "{689E064A0EE1B889}" {
+     ResourceName "{89156B35C5C3A439}Assets/Props/Military/Training/TargetInfantry_01/TargetInfantry_01_folding.pap"
+     BoneNames {
+      "Target"
+     }
+     SimulationDistance 600
+    }
+   }
+  }
+  SCR_DestructionMultiPhaseComponent "{689E064A0EE1B88F}" {
+   Enabled 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{689E064A0EE1B88D}" {
+     m_PhaseModel "{A2AD47DACC04A67F}Assets/Props/Military/Training/TargetInfantry_01/dst/TargetInfantry_01_dst.xob"
+    }
+   }
+  }
+  SCR_SoundDataComponent "{689E064A0EE1B883}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{689E064A0EE1B880}" {
+     m_sSoundProject "{C5762439172CA203}Sounds/Props/ShootingRangeTarget/Props_ShootingRangeTarget.acp"
+     m_sSoundEventName "SOUND_TARGET_DOWN"
+    }
+    SCR_AudioSourceConfiguration "{689E064A0EE1B881}" {
+     m_sSoundProject "{C5762439172CA203}Sounds/Props/ShootingRangeTarget/Props_ShootingRangeTarget.acp"
+     m_sSoundEventName "SOUND_TARGET_UP"
+    }
+   }
+  }
+  RplComponent "{689E064A0EE1B887}" {
+  }
+  Hierarchy "{689E064A0EE1B884}" {
+  }
+ }
+ coords 1264.723 51.001 1460.314
+ angles 0 -179.991 0
+ m_iTargetDistance 10
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{53848A4D75ABF3E6}Assets/Weapons/HeavyWeapons/M2HB/Data/can22.edds"
+ NMOMap "{2459E62381B12C79}Assets/Weapons/HeavyWeapons/M2HB/Data/M2_50cal_ammoBox_NMO.edds"
+}

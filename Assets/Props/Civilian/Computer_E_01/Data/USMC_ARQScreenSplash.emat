@@ -1,0 +1,4 @@
+MatPBRBasic {
+ EmissiveMap "{D443E0D6F060043F}Assets/RangeConsole/Data/bg2.edds"
+ BCRMap "{D443E0D6F060043F}Assets/RangeConsole/Data/bg2.edds"
+}

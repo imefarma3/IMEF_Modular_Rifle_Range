@@ -1,0 +1,5 @@
+MatPBRBasic {
+ SurfaceProperties "{EA270CE454C419FD}Common/Materials/Game/wood.gamemat"
+ MetalnessScale 0
+ BCRMap "{9CD9C56AAD4ABD0D}Assets/Props/Military/Training/TargetInfantry_01/data/bayLongTarget.edds"
+}

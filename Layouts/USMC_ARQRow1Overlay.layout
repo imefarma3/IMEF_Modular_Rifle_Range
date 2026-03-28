@@ -1,0 +1,157 @@
+WorkspaceWidgetClass {
+ Name "Row1OverlayWorkspace"
+ {
+  FrameWidgetClass {
+   Name "Panel"
+   Slot FrameWidgetSlot {
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 960
+    OffsetRight -960
+    SizeY 56
+    OffsetBottom -56
+   }
+   {
+    TextWidgetClass {
+     Name "Row1_Name"
+     Slot FrameWidgetSlot {
+      PositionX 16
+      OffsetLeft 16
+      PositionY 8
+      OffsetTop 8
+      SizeX 430
+      OffsetRight -446
+      SizeY 40
+      OffsetBottom -48
+     }
+     Color 1 0 0 1
+     Text "STANDBY"
+     "Font Size" 28
+     "Min Font Size" 18
+     "Vertical Alignment" Center
+     FontProperties FontProperties {
+      ForceFont 1
+      Bold 1
+     }
+    }
+    TextWidgetClass {
+     Name "Row1_Dest"
+     Slot FrameWidgetSlot {
+      PositionX 482
+      OffsetLeft 482
+      PositionY 8
+      OffsetTop 8
+      SizeX 48
+      OffsetRight -530
+      SizeY 40
+      OffsetBottom -48
+     }
+     Color 1 0 0 1
+     Text "0"
+     "Font Size" 28
+     "Min Font Size" 18
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties {
+      ForceFont 1
+      Bold 1
+     }
+    }
+    TextWidgetClass {
+     Name "Row1_A"
+     Slot FrameWidgetSlot {
+      PositionX 562
+      OffsetLeft 562
+      PositionY 8
+      OffsetTop 8
+      SizeX 34
+      OffsetRight -596
+      SizeY 40
+      OffsetBottom -48
+     }
+     Color 1 0 0 1
+     Text "-"
+     "Font Size" 24
+     "Min Font Size" 18
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties {
+      ForceFont 1
+      Bold 1
+     }
+    }
+    TextWidgetClass {
+     Name "Row1_B"
+     Slot FrameWidgetSlot {
+      PositionX 616
+      OffsetLeft 616
+      PositionY 8
+      OffsetTop 8
+      SizeX 34
+      OffsetRight -650
+      SizeY 40
+      OffsetBottom -48
+     }
+     Color 1 0 0 1
+     Text "-"
+     "Font Size" 24
+     "Min Font Size" 18
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties {
+      ForceFont 1
+      Bold 1
+     }
+    }
+    TextWidgetClass {
+     Name "Row1_C"
+     Slot FrameWidgetSlot {
+      PositionX 670
+      OffsetLeft 670
+      PositionY 8
+      OffsetTop 8
+      SizeX 34
+      OffsetRight -704
+      SizeY 40
+      OffsetBottom -48
+     }
+     Color 1 0 0 1
+     Text "-"
+     "Font Size" 24
+     "Min Font Size" 18
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties {
+      ForceFont 1
+      Bold 1
+     }
+    }
+    TextWidgetClass {
+     Name "Row1_Rating"
+     Slot FrameWidgetSlot {
+      PositionX 738
+      OffsetLeft 738
+      PositionY 8
+      OffsetTop 8
+      SizeX 210
+      OffsetRight -948
+      SizeY 40
+      OffsetBottom -48
+     }
+     Color 1 0 0 1
+     Text "-"
+     "Font Size" 24
+     "Min Font Size" 18
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties {
+      ForceFont 1
+      Bold 1
+     }
+    }
+   }
+  }
+ }
+}

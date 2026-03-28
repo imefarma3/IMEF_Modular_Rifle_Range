@@ -1,0 +1,6 @@
+MatPBRBasic {
+ SpecularMul 0.409
+ RoughnessScale 1.412
+ MetalnessScale 1.215
+ BCRMap "{7861137FC73FC6BB}Assets/RangeConsole/Data/sticker.edds"
+}

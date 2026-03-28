@@ -1,0 +1,1086 @@
+WorkspaceWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass "{68B72006196B45F9}" {
+   Name "Temp_Background"
+   Slot FrameWidgetSlot "{68B72006196B45E2}" {
+    Anchor 0 0 0 0
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 1920
+    OffsetRight -1920
+    SizeY 1080
+    OffsetBottom -1080
+   }
+   Color 1 1 1 0.1812
+   Texture "{D9674B5CBEB65087}Assets/ME_Bulding/Bilboard/Data/RangeSheet1.edds"
+   Size 1024 512
+  }
+  TextWidgetClass "{68B7200574FFF520}" {
+   Name "Row1_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.715
+    PositionY 338.71
+    OffsetTop 338.71
+    SizeX 827.445
+    OffsetRight -956.16
+    SizeY 68.924
+    OffsetBottom -407.634
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203FBEE2B948}" {
+   Name "Row2_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.7
+    PositionY 430.01
+    OffsetTop 430
+    SizeX 827.445
+    OffsetRight -956.2
+    SizeY 68.924
+    OffsetBottom -498.9
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203F8666E7F0}" {
+   Name "Row3_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.7
+    PositionY 521.995
+    OffsetTop 522
+    SizeX 827.5
+    OffsetRight -956.2
+    SizeY 68.9
+    OffsetBottom -590.9
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203F8443C7CD}" {
+   Name "Row4_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.7
+    PositionY 615.361
+    OffsetTop 615.4
+    SizeX 827.5
+    OffsetRight -956.2
+    SizeY 68.9
+    OffsetBottom -684.3
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203FB900E360}" {
+   Name "Row5_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.7
+    PositionY 706.122
+    OffsetTop 706.1
+    SizeX 827.5
+    OffsetRight -956.2
+    SizeY 68.9
+    OffsetBottom -775
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203FB81A97F2}" {
+   Name "Row6_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.7
+    PositionY 792.976
+    OffsetTop 793
+    SizeX 827.5
+    OffsetRight -956.2
+    SizeY 68.9
+    OffsetBottom -861.9
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203FB8F2F335}" {
+   Name "Row7_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.7
+    PositionY 884.07
+    OffsetTop 884.1
+    SizeX 827.5
+    OffsetRight -956.2
+    SizeY 68.9
+    OffsetBottom -953
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203FBFEE5690}" {
+   Name "Row8_Name"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 128.715
+    OffsetLeft 128.7
+    PositionY 979.435
+    OffsetTop 979.4
+    SizeX 827.5
+    OffsetRight -956.2
+    SizeY 68.9
+    OffsetBottom -1048.3
+   }
+   Color 0 0 0 1
+   Text "TEST"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203E98451D7E}" {
+   Name "Row1_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 338.71
+    OffsetTop 338.7
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -407.6
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203EADCC6F29}" {
+   Name "Row2_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 430.01
+    OffsetTop 430
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -498.9
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203EADE8740F}" {
+   Name "Row3_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 521.995
+    OffsetTop 522
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -590.9
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203EAC0ADB42}" {
+   Name "Row4_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 615.361
+    OffsetTop 615.4
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -684.3
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203EAC27392C}" {
+   Name "Row5_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 706.122
+    OffsetTop 706.1
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -775
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203EAC43F5E9}" {
+   Name "Row6_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 792.976
+    OffsetTop 793
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -861.9
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203EAC5CDB69}" {
+   Name "Row7_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 884.07
+    OffsetTop 884.1
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -953
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203EA00A83B8}" {
+   Name "Row8_Dest"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1008.28
+    OffsetLeft 1008.3
+    PositionY 979.435
+    OffsetTop 979.4
+    SizeX 60.884
+    OffsetRight -1069.2
+    SizeY 68.924
+    OffsetBottom -1048.4
+   }
+   Color 0 0 0 1
+   Text "50"
+   "Font Size" 60
+   "Min Font Size" 60
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203E35AF7E24}" {
+   Name "Row1_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 338.71
+    OffsetTop 338.7
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -407.6
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203DFE2F4358}" {
+   Name "Row2_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 430.01
+    OffsetTop 430
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -498.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203DFE4F9C62}" {
+   Name "Row3_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 521.995
+    OffsetTop 522
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -590.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203DFE6D8413}" {
+   Name "Row4_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 615.361
+    OffsetTop 615.4
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -684.3
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203DFE8C0A9F}" {
+   Name "Row5_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 706.122
+    OffsetTop 706.1
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -775
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203DFEB10937}" {
+   Name "Row6_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 792.976
+    OffsetTop 793
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -861.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203DFED68F8E}" {
+   Name "Row7_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 884.07
+    OffsetTop 884.1
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -953
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203DFD4F2EAB}" {
+   Name "Row8_A"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1111.21
+    OffsetLeft 1111.2
+    PositionY 979.435
+    OffsetTop 979.4
+    SizeX 80.78
+    OffsetRight -1192
+    SizeY 68.9
+    OffsetBottom -1048.3
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FF75B4D}" {
+   Name "Row1_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 338.71
+    OffsetTop 338.7
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.9
+    OffsetBottom -407.6
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FF4DEDE}" {
+   Name "Row2_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 430.01
+    OffsetTop 430
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.9
+    OffsetBottom -498.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FF402CF}" {
+   Name "Row3_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 521.995
+    OffsetTop 522
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.9
+    OffsetBottom -590.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FF46173}" {
+   Name "Row4_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 615.361
+    OffsetTop 615.4
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.9
+    OffsetBottom -684.3
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FF5C74E}" {
+   Name "Row5_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 706.122
+    OffsetTop 706.1
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.9
+    OffsetBottom -775
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FF524F4}" {
+   Name "Row6_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 792.976
+    OffsetTop 793
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.9
+    OffsetBottom -861.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FFA86BA}" {
+   Name "Row7_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 884.07
+    OffsetTop 884.1
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.9
+    OffsetBottom -953
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D4FFAE217}" {
+   Name "Row8_B"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1211.15
+    OffsetLeft 1211.2
+    PositionY 979.435
+    OffsetTop 979.4
+    SizeX 80.8
+    OffsetRight -1291.9
+    SizeY 68.896
+    OffsetBottom -1048.3
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0AFCC47C}" {
+   Name "Row1_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1311.11
+    OffsetLeft 1311.1
+    PositionY 338.71
+    OffsetTop 338.7
+    SizeX 80.8
+    OffsetRight -1391.9
+    SizeY 68.9
+    OffsetBottom -407.6
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0AFC5871}" {
+   Name "Row2_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1308.91
+    OffsetLeft 1308.9
+    PositionY 430.01
+    OffsetTop 430
+    SizeX 80.8
+    OffsetRight -1389.7
+    SizeY 68.9
+    OffsetBottom -498.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0AFDB161}" {
+   Name "Row3_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1308.91
+    OffsetLeft 1308.9
+    PositionY 521.995
+    OffsetTop 522
+    SizeX 80.8
+    OffsetRight -1389.7
+    SizeY 68.899
+    OffsetBottom -590.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0AFD09AE}" {
+   Name "Row4_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1308.91
+    OffsetLeft 1308.9
+    PositionY 615.361
+    OffsetTop 615.4
+    SizeX 80.8
+    OffsetRight -1389.7
+    SizeY 68.901
+    OffsetBottom -684.3
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0AFD637D}" {
+   Name "Row5_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1308.91
+    OffsetLeft 1308.9
+    PositionY 706.122
+    OffsetTop 706.1
+    SizeX 80.8
+    OffsetRight -1389.7
+    SizeY 68.9
+    OffsetBottom -775
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0902F32E}" {
+   Name "Row6_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1308.91
+    OffsetLeft 1308.9
+    PositionY 792.976
+    OffsetTop 793
+    SizeX 80.8
+    OffsetRight -1389.7
+    SizeY 68.899
+    OffsetBottom -861.9
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0902479E}" {
+   Name "Row7_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1308.91
+    OffsetLeft 1308.9
+    PositionY 884.07
+    OffsetTop 884.1
+    SizeX 80.8
+    OffsetRight -1389.7
+    SizeY 68.9
+    OffsetBottom -953
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203D0903D7CA}" {
+   Name "Row8_C"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1308.91
+    OffsetLeft 1308.9
+    PositionY 979.435
+    OffsetTop 979.4
+    SizeX 80.8
+    OffsetRight -1389.7
+    SizeY 68.9
+    OffsetBottom -1048.3
+   }
+   Color 0 0 0 1
+   Text "YES"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C93984C93}" {
+   Name "Row1_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 338.71
+    OffsetTop 338.7
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -407.6
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C4E0921B2}" {
+   Name "Row2_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 430.01
+    OffsetTop 430
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -498.9
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C4E627209}" {
+   Name "Row3_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 521.995
+    OffsetTop 522
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -590.9
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C4E3DE541}" {
+   Name "Row4_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 615.361
+    OffsetTop 615.4
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -684.3
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C4E827309}" {
+   Name "Row5_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 706.122
+    OffsetTop 706.1
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -775
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C4EEBE34F}" {
+   Name "Row6_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 792.976
+    OffsetTop 793
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -861.9
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C4D0052F1}" {
+   Name "Row7_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 884.07
+    OffsetTop 884.1
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -953
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+  TextWidgetClass "{68B7203C4D1EFE68}" {
+   Name "Row8_Rating"
+   Slot FrameWidgetSlot "{68B7200574FFF54C}" {
+    PositionX 1409.53
+    OffsetLeft 1409.5
+    PositionY 979.435
+    OffsetTop 979.4
+    SizeX 483.64
+    OffsetRight -1893.2
+    SizeY 68.9
+    OffsetBottom -1048.3
+   }
+   Color 0 0 0 1
+   Text "Sharpshooter"
+   "Font Size" 50
+   "Min Font Size" 50
+   "Horizontal Alignment" Center
+   "Vertical Alignment" Center
+   FontProperties FontProperties "{68B72005088F536F}" {
+    ForceFont 1
+    Bold 1
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+USMC_ARQRangeBoard_RTTest {
+ ID "68E0F4F221AA1001"
+ components {
+  RplComponent "{68E0F4F221AA1002}" {
+  }
+  MeshObject "{68E0F4F221AA1003}" {
+   Object "{4C2501C17BBEAB90}Assets/ME_Bulding/Bilboard/billboard_1_ep1.xob"
+   Materials {
+    MaterialAssignClass "{68E0F4F221AA1004}" {
+     SourceMaterial "board_front"
+     AssignedMaterial "{68E1022B5C6C1003}Assets/ME_Sign/Billboard/USMC_ARQBillboard_RTTest.emat"
+    }
+   }
+  }
+ }
+ coords 151.717 0 180.118
+ m_BoardLayout "{68E1022B5C6C1002}Layouts/USMC_ARQBoardRTTest.layout"
+}

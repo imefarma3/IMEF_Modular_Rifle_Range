@@ -1,0 +1,9 @@
+MatPBRDecal {
+ Color 0.408 0.408 0.408 1
+ SurfaceProperties "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+ AlphaMul 0.506
+ BlendMode AlphaBlend
+ BCRMap "{30868830CAC6979F}Assets/_SharedData/Decals/ST_DecalInterior_01_BCR.edds" 
+ OpacityMap "{51B3BA075492C4AE}Assets/_SharedData/Decals/ST_DecalInterior_01_A.edds" 
+ NMOMap "{085E33A213B1C501}Assets/_SharedData/Decals/ST_DecalInterior_01_NMO.edds" 
+}

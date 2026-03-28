@@ -1,0 +1,137 @@
+USMC_ARQRange {
+ ID "68F15A10D00685B5"
+ coords 100 0 25
+ m_LaneEntityNames {
+  "ARQ_Lane_1"
+ }
+ m_CommandGapSeconds 10
+ m_CommandSpeakerEntityNames {
+  "RangeSpeaker_1"
+  "RangeSpeaker_2"
+ }
+ m_CommandSoundProject "{3CA7DF3D2EC2033C}Sounds/ARQ_Sounds.acp"
+ {
+  GenericEntity Layer1 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   ID "68F15A10D00685B7"
+   coords 0 0 7.5
+   {
+    SCR_DestructibleBuildingEntity : "{33F50E1C918159AB}Prefabs/Structures/Military/Houses/GuardTower_01/GuardTower_01_base.et" {
+     ID "68F15A10D006CC49"
+     coords 0 0 -7.5
+     {
+      GenericEntity : "{7762F50A860DD074}Prefabs/Props/Military/Furniture/TableMilitary_US_01.et" {
+       ID "68F15A10D006CC4B"
+       components {
+        SCR_EditableEntityComponent "{5EF0B7B0FEC3C281}" {
+         Enabled 0
+         m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+          Name "(Table_Desk_US_02)"
+          m_Image ""
+          m_aAuthoredLabels {
+          }
+          m_aAutoLabels {
+           ENTITYTYPE_OBJECT SIZE_S
+          }
+          m_EntityChildrenBudgetCost {
+           SCR_EntityBudgetValue "{5EF0B7B0FEC24048}" {
+            m_BudgetType PROPS
+            m_Value 3
+           }
+          }
+         }
+        }
+        SCR_EditorLinkComponent "{5EF0B7B0FEC33853}" {
+         Enabled 0
+        }
+        SCR_PreviewEntityComponent "{5EF0B7B0FEC2BB34}" {
+         Enabled 0
+         m_bRuntime 0
+        }
+        SCR_SlotCompositionComponent "{52CAE30B655050CF}" {
+         Enabled 0
+        }
+        Hierarchy "{5DC6DD2290D85C34}" {
+        }
+       }
+       coords 0 6.985 0.819
+       angles 0 0 0
+      }
+      USMC_ARQRangeStartConsole : "{A9DC69EC1CE466A0}Prefabs/Props/Civilian/Computer_E_01/USMC_ARQRangeController.et" {
+       ID "68F15A10D006CC4C"
+       coords 0 7.885 0.82
+       angles 0 -180 0
+       m_RangeEntityName "ARQ_Range"
+      }
+      $grp GenericEntity : "{962A737E048E4B9E}Prefabs/Props/Civilian/Loudspeaker_01/Loudspeaker.et" {
+       RangeSpeaker_1 {
+        ID "68F76CB0A7F41322"
+        components {
+         SignalsManagerComponent "{68F76CB0E5D7BB3F}" {
+         }
+         SoundComponent "{68F76CB0E0CE95F3}" {
+          Filenames {
+           "{3CA7DF3D2EC2033C}Sounds/ARQ_Sounds.acp"
+          }
+         }
+        }
+        coords 2.258 7.008 2.531
+        angles -45 45 0
+       }
+       RangeSpeaker_2 {
+        ID "68F76CB0A7F41323"
+        components {
+         SignalsManagerComponent "{68F76CB0E5D7BB40}" {
+         }
+         SoundComponent "{68F76CB0E0CE95F4}" {
+          Filenames {
+           "{3CA7DF3D2EC2033C}Sounds/ARQ_Sounds.acp"
+          }
+         }
+        }
+        coords -2.258 7.008 2.531
+        angles -45 -45 0
+       }
+      }
+     }
+    }
+    $grp USMC_ARQRangeBoard_RTTest : "{68E1022B5C6C1001}Prefabs/Structures/Billboard/USMC_ARQBillboard_RTTest.et" {
+     ARQBoard_4 {
+      ID "68F15A10D00685B0"
+      coords 4.201 0 7.5
+      m_RangeEntityName "ARQ_Range"
+      m_BoardStartLaneNumber 25
+      m_BoardLayout "{25C4A0EF3D4E45A3}Layouts/USMC_ARQBoardRTTest_25_32.layout"
+     }
+     ARQBoard_5 {
+      ID "68F15A10D00685B1"
+      coords 8.397 0 7.5
+      m_RangeEntityName "ARQ_Range"
+      m_BoardStartLaneNumber 33
+      m_BoardLayout "{33D5B1FC2E5F46B4}Layouts/USMC_ARQBoardRTTest_33_40.layout"
+     }
+     ARQBoard_2 {
+      ID "68F15A10D006AC75"
+      coords -4.206 0 7.5
+      m_RangeEntityName "ARQ_Range"
+      m_BoardStartLaneNumber 9
+      m_BoardLayout "{7A08E2D68B7A43F1}Layouts/USMC_ARQBoardRTTest_9_16.layout"
+     }
+     ARQBoard_3 {
+      ID "68F15A10D006AC77"
+      coords 0 0 7.5
+      m_RangeEntityName "ARQ_Range"
+      m_BoardStartLaneNumber 17
+      m_BoardLayout "{17B9C3E454F144F2}Layouts/USMC_ARQBoardRTTest_17_24.layout"
+     }
+     ARQBoard_1 {
+      ID "68F15A10D006CC77"
+      coords -8.4 0 7.5
+      m_RangeEntityName "ARQ_Range"
+      m_BoardStartLaneNumber 1
+      m_BoardLayout "{68E1022B5C6C1002}Layouts/USMC_ARQBoardRTTest.layout"
+     }
+    }
+   }
+  }
+ }
+}

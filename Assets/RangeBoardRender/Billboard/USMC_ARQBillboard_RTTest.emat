@@ -1,0 +1,9 @@
+MatPBRBasic {
+ Emissive 1 1 1 1
+ EmissiveLV 1.43
+ ApplyAlbedoToEmissive 1
+ Cull none
+ Sort decal
+ BlendMode AlphaBlend
+ BCRMap "$rendertarget"
+}
